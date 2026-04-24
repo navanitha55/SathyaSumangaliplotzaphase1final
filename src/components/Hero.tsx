@@ -61,7 +61,7 @@ const Hero = () => {
               Starting ₹1999/sqft
             </p>
             <p className="text-primary-foreground/80 text-xs sm:text-sm mt-1 break-words">
-              Sumangali Plotza • Near SPPR Road • 90% Bank Loan Available
+              Sumangali Plotza • Near CPPR Road • 90% Bank Loan Available
             </p>
           </div>
 
@@ -74,7 +74,7 @@ const Hero = () => {
           {/* Location */}
           <div className="flex items-center justify-center gap-2 text-primary-foreground/90 mb-8 animate-slide-up px-2 text-sm sm:text-base" style={{ animationDelay: "0.2s" }}>
             <MapPin className="h-5 w-5 text-accent shrink-0" />
-            <span>Redhills, Janapanchatram Junction, Chennai (Near SPPR Road)</span>
+            <span>Redhills, Janapanchatram Junction, Chennai (Near CPPR Road)</span>
           </div>
 
           {/* WhatsApp as PRIMARY CTA */}
